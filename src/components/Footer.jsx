@@ -34,7 +34,7 @@ const Footer = () => {
           <div className="footer-brand">
             <div className="logo-container">
               <img src={logo} alt="SurakshaNet Logo" className="logo" />
-              <span className="logo-text">SurakshaNet</span>
+              <span className="logo-text">C0mrades</span>
             </div>
             <p className="slogan">Har Click Pe Suraksha, Har Insaan Ki Raksha.</p>
             <div className="social-links">
@@ -67,7 +67,7 @@ const Footer = () => {
 
           <div className="footer-contact">
             <h3 className="footer-heading">Contact Us</h3>
-            <p>Email: contact@surakshanet.com</p>
+            <p>Email: contact@Comrades.com</p>
             <p>Phone: +91 12345 67890</p>
             <p>Address: 123 Cyber Street, Tech City, India</p>
           </div>

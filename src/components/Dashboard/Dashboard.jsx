@@ -19,7 +19,7 @@ const Dashboard = () => {
     <div className="dashboard section-padding">
       <div className="container">
         <div className="dashboard-header">
-          <h1 className="dashboard-title">SurakshaNet Command Center</h1>
+          <h1 className="dashboard-title">C0mrades Command Center</h1>
           <p className="dashboard-subtitle">
             AI-powered cybersecurity management and monitoring
           </p>

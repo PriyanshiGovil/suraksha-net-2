@@ -10,7 +10,7 @@ const DashboardPreview = () => (
     <rect width="600" height="400" fill="#0f0f1e" rx="8" ry="8"/>
     <rect x="20" y="20" width="560" height="360" fill="#1a1a2e" rx="4" ry="4"/>
     <rect x="40" y="40" width="520" height="40" fill="#088395" rx="4" ry="4"/>
-    <text x="50" y="65" fill="#00ffc8" fontFamily="monospace" fontSize="16">SurakshaNet Command Center</text>
+    <text x="50" y="65" fill="#00ffc8" fontFamily="monospace" fontSize="16">Comrades Command Center</text>
     <rect x="40" y="100" width="250" height="120" fill="#0a4d68" rx="4" ry="4"/>
     <text x="50" y="125" fill="#eaeaea" fontFamily="monospace" fontSize="14">System Status</text>
     <text x="50" y="150" fill="#05bfdb" fontFamily="monospace" fontSize="12">Network: Protected</text>
@@ -139,13 +139,13 @@ const Landing = () => {
           {/* RIGHT COLUMN: TEXT + COMMAND CENTER */}
           <div className={`hero-content ${isVisible ? 'fade-in' : ''}`}>
             <h1 className="hero-title">
-              Welcome to <span className="gradient-text">SurakshaNet</span>
+              Welcome to <span className="gradient-text">C0mrades</span>
             </h1>
             <p className="hero-slogan gradient-text">
               Har Click Pe Suraksha, Har Insaan Ki Raksha.
             </p>
             <p className="hero-description">
-              SurakshaNet is your comprehensive cybersecurity solution...
+              C0mrades is your comprehensive cybersecurity solution...
             </p>
             <div className="hero-buttons">
               <Link to="/services" className="btn">
@@ -168,7 +168,7 @@ const Landing = () => {
       <section className="features section-padding">
         <div className="container">
           <div className="section-header">
-            <h2 className="section-title">Why Choose SurakshaNet?</h2>
+            <h2 className="section-title">Why Choose C0mrades?</h2>
             <p className="section-subtitle">
               Advanced cybersecurity solutions powered by AI and machine learning
             </p>

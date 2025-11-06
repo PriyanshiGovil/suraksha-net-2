@@ -71,7 +71,7 @@ const Terminal = forwardRef((props, ref) => {
   return (
     <div className="terminal">
       <div className="terminal-header">
-        <div className="terminal-title">SurakshaNet Terminal v1.0</div>
+        <div className="terminal-title">C0mrades Terminal v1.0</div>
         <div className="terminal-controls">
           <button className="terminal-control" onClick={clearTerminal}>Clear</button>
         </div>

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { BiMenu, BiX } from "react-icons/bi";
-import logo from "../assets/logo.svg"; // Fixed path and extension
+import logo from "../assets/logo.svg";
 import "./Navbar.css";
 
 const Navbar = () => {
@@ -14,6 +14,7 @@ const Navbar = () => {
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services' },
+    { name: 'Business Model', path: '/business-model' },
     { name: 'Dashboard', path: '/dashboard' },
     { name: 'About', path: '/about' },
     { name: 'Contact', path: '/contact' },
@@ -22,15 +23,13 @@ const Navbar = () => {
   return (
     <nav className="navbar">
       <div className="navbar-content">
-        {/* Left-aligned logo */}
         <div className="logo-container">
           <Link to="/" className="logo-link">
-            <img src={logo} alt="SurakshaNet Logo" className="logo" />
-            <span className="logo-text">SurakshaNet</span>
+            <img src={logo} alt="C0mrades Logo" className="logo" />
+            <span className="logo-text">C0mrades</span>
           </Link>
         </div>
 
-        {/* Right-aligned navigation with mobile menu */}
         <div className="nav-section">
           <ul className={`nav-links ${isOpen ? 'active' : ''}`}>
             {navLinks.map((link, index) => (
