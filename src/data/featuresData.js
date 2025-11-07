@@ -1,36 +1,43 @@
-﻿// src/data/featuresData.js
-const featuresData = [
+﻿const featuresData = [
   {
     id: 1,
-    title: "Universal Command Line",
-    description: "Convert natural language to command-line instructions with AI-powered intelligence.",
-    icon: "bi-terminal",
-    fullDescription: "Universal Command Line revolutionizes the way users interact with terminal interfaces by converting natural language queries into precise command-line instructions. This powerful tool uses advanced Natural Language Processing (NLP) to understand user intent and provide accurate command translations with confidence scores.",
-    actions: ["Try Now", "View Examples", "Documentation", "Settings"]
+    title: 'Command C0mrades',
+    icon: 'bi-terminal',
+    description: 'Convert natural language to command-line instructions with AI-powered intelligence.',
+    fullDescription: 'Advanced AI-powered tool that converts natural language commands into executable command-line instructions.',
+    actions: ['Convert Command', 'Get Help', 'View Examples']
   },
   {
     id: 2,
-    title: "BorderX",
-    description: "Secure communication and steganography for defense operations.",
-    icon: "bi-lock",
-    fullDescription: "BorderX is a secure communication system designed for defense and border forces. It provides offline, end-to-end encrypted messaging and steganographic communication capabilities. The system includes two main components: StegnoChat for secure messaging and StegEncrypt for hiding messages in images.",
-    actions: ["Try StegnoChat", "Try StegEncrypt", "Documentation", "Settings"]
+    title: 'C0mrades Secure',
+    icon: 'bi-shield-lock',
+    description: 'Secure communication and steganography for defense operations.',
+    fullDescription: 'Military-grade secure communication platform with advanced steganography capabilities.',
+    actions: ['Encrypt Message', 'Hide Data', 'Secure Channel']
   },
   {
     id: 3,
-    title: "LegalEase",
-    description: "Analyze legal documents and privacy policies with AI-powered insights.",
-    icon: "bi-file-earmark-text",
-    fullDescription: "LegalEase is a smart browser extension that automatically analyzes online agreements and privacy policies. It scans the visible content and highlights key clauses using a keyword-based detection system. LegalEase generates easy-to-understand summaries that point out positive aspects like transparency and user rights.",
-    actions: ["Analyze Document", "View History", "Settings", "Help"]
+    title: 'C0mrades Lens',
+    icon: 'bi-file-text',
+    description: 'Analyze legal documents and privacy policies with AI-powered insights.',
+    fullDescription: 'AI-powered legal document analysis tool for privacy policies and terms of service.',
+    actions: ['Analyze Document', 'Check Compliance', 'Generate Summary']
   },
   {
     id: 4,
-    title: "ConvulenceAI",
-    description: "Enterprise Data Intelligence & Secure Communication Platform",
-    icon: "bi-rocket-takeoff",
-    fullDescription: "ConvulenceAI is an advanced platform that combines data intelligence with secure communication. It provides AI-powered data analysis, secure file sharing, encrypted messaging, and steganography capabilities. The platform is designed for enterprises that need to handle sensitive data while enabling collaboration and analysis.",
-    actions: ["Try Now", "View Documentation", "Settings", "Contact Support"]
+    title: 'C0mradeSphere',
+    icon: 'bi-rocket-takeoff',
+    description: 'Enterprise Data Intelligence & Secure Communication Platform',
+    fullDescription: 'Comprehensive enterprise platform for data intelligence and secure communications.',
+    actions: ['Start Chat', 'Analyze Data', 'Generate Report']
+  },
+  {
+    id: 5,
+    title: 'UpSkill with C0mrades',
+    icon: 'bi-mortarboard',
+    description: 'Take lessons about cybersecurity from the mentor.',
+    externalLink: 'https://youtu.be/v3iB6oQq_f0?si=KehhISxgRI4AHE9f',
+    isExternal: true
   }
 ];
 

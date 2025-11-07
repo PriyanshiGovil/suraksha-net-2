@@ -16,7 +16,7 @@ const LoginScreen = () => {
     <div className="convulenceai-container">
       <div className="feature-header">
         <div className="feature-icon">🚀</div>
-        <h1>ConvulenceAI Login</h1>
+        <h1>C0mradeSphere Login</h1>
         <p className="feature-subtitle">Select your role to access the platform</p>
       </div>
 
@@ -63,7 +63,7 @@ const LoginScreen = () => {
           style={{ width: '100%', marginTop: '1.5rem' }}
           onClick={handleLogin}
         >
-          Login to ConvulenceAI
+          Login to C0mradeSphere
         </button>
       </div>
     </div>

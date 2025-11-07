@@ -283,9 +283,9 @@ We may update this privacy policy from time to time. We will notify you of any c
           </div>
           
           <div className="settings-section">
-            <h3>About LegalEase</h3>
+            <h3>About C0mrades Lens</h3>
             <div className="about-info">
-              <p>LegalEase helps you understand complex legal documents by analyzing them for key terms and potential issues.</p>
+              <p>C0mradese Lens helps you understand complex legal documents by analyzing them for key terms and potential issues.</p>
               <p>Version 1.0.0</p>
               <button className="btn btn-outline">Check for Updates</button>
             </div>

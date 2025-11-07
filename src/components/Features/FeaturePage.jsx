@@ -1,4 +1,4 @@
-﻿import { useParams, Link } from 'react-router-dom'
+﻿import { useParams, Link, Navigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import featuresData from '../../data/featuresData.js'
 import useFeatureActions from '../../hooks/useFeatureActions.js'
@@ -25,6 +25,11 @@ const FeaturePage = () => {
     setFeature(foundFeature)
     setIsVisible(true)
   }, [featureId])
+
+  // Redirect if trying to access external feature directly
+  if (feature && feature.isExternal) {
+    return <Navigate to="/services" replace />
+  }
 
   if (!feature) {
     return (
@@ -154,7 +159,7 @@ const FeaturePage = () => {
           <div className="feature-actions">
             <h2>Actions</h2>
             <div className="action-buttons">
-              {feature.actions.map((action, index) => (
+              {feature.actions && feature.actions.map((action, index) => (
                 <button 
                   key={index}
                   className={`btn ${actionLoading === action ? 'loading' : ''}`}

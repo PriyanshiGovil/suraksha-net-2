@@ -7,25 +7,25 @@ const BusinessModel = () => {
   const pricingPlans = [
     {
       id: 1,
-      name: 'Premium Plan',
+      name: 'Premium Plan-Tech Stack Detection & CVE Analysis',
       price: '₹999',
       period: 'per month',
       features: [
-        'Instant subscribed alert',
-        'Specialized solution to impost threats',
-        'Analysis of security status'
+        'Identifying technologies',
+        'Mapping CVEs',
+        'Risk prioritization and remediation'
       ],
       borderColor: '#00bcd4'
     },
     {
       id: 2,
-      name: 'Advance Plan',
+      name: 'Advance Plan-CVE Analysis and Website Defacement Detection and Automated Response',
       price: '₹1999',
       period: 'per month',
       features: [
-        'Instant subscribed alert',
-        'Specialized solution to impost threats',
-        'Realtime alert solution for latest attack',
+        'Risk Prioritization and remediation of tech stack in websites',
+        'Monitoring for defacement and alert admins',
+        'Incident response workflows like passwprd reset,forensics,attack logging through WAF',
         'Deep analytics'
       ],
       borderColor: '#00ff96',
@@ -33,13 +33,13 @@ const BusinessModel = () => {
     },
     {
       id: 3,
-      name: 'Custom Plan',
+      name: 'Custom Plan-Web Security Package',
       price: '₹4999',
       period: 'per month',
       features: [
-        'Instant subscribed alert and security',
-        'Custom visuals insights',
-        'Custom dataset',
+        'Risk Prioritization and remediation of tech stack in websites',
+        'Automated Google Dorking',
+        'Monitoring for defacement and alert admins',
         'Deep analytics',
         'Vulnerability checker',
         'Bug Hunter'

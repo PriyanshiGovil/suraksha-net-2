@@ -187,7 +187,7 @@ const BorderXFeature = () => {
       <div className="borderx-feature">
         <div className="login-container">
           <div className="login-header">
-            <h1>BorderX</h1>
+            <h1>C0mrades</h1>
             <p>Secure Communication System</p>
           </div>
           
@@ -247,7 +247,7 @@ const BorderXFeature = () => {
     <div className="borderx-feature">
       {/* Navigation Bar */}
       <div className="navbar">
-        <div className="navbar-title">BorderX</div>
+        <div className="navbar-title">C0mrades Secure</div>
         <div className="navbar-tabs">
           <button 
             className={`tab-btn ${activeTab === 'chat' ? 'active' : ''}`}
@@ -443,7 +443,7 @@ const BorderXFeature = () => {
       </div>
       
       <div className="feature-footer">
-        <p>BorderX Secure Communication System • Offline Operation • Local Processing Only</p>
+        <p>C0mrades Secure Communication System • Offline Operation • Local Processing Only</p>
         <p>Warning: Do not share passphrases or credentials</p>
       </div>
     </div>

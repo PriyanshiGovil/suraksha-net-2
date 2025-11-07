@@ -13,7 +13,7 @@ const ConvulenceAI = ({ inFeaturePage = false }) => {
       <div className="convulenceai-container">
         <div className="glass-card" style={{ textAlign: "center", padding: "2rem" }}>
           <h3>Authentication Required</h3>
-          <p>Please log in to access ConvulenceAI</p>
+          <p>Please log in to access C0mradeSphere</p>
           <a href="/login" className="tab-btn" style={{ display: "inline-block", marginTop: "1rem" }}>
             Go to Login
           </a>
@@ -626,7 +626,7 @@ const ConvulenceAI = ({ inFeaturePage = false }) => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          ConvulenceAI
+          C0mradeSphere
         </motion.h1>
         <motion.p 
           className="feature-subtitle"
