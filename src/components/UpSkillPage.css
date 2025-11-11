@@ -1,0 +1,115 @@
+/* --- Yeh code BusinessModel page ke colors se inspired hai --- */
+
+.upskill-page {
+  min-height: 100vh;
+  /* BusinessModel se liya gaya background gradient */
+  background: linear-gradient(135deg, #0a0e1f 0%, #1a1f35 50%, #0a0e1f 100%);
+  padding: 80px 20px;
+  position: relative;
+  overflow: hidden;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* BusinessModel se liya gaya subtle overlay effect */
+.upskill-page::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 20%, rgba(0, 188, 212, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(0, 255, 150, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Title aur subtitle ko z-index diya taaki overlay ke uppar dikhein */
+.upskill-title, .upskill-subtitle {
+  position: relative;
+  z-index: 1;
+}
+
+.upskill-title {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  /* BusinessModel se liya gaya title gradient */
+  background: linear-gradient(135deg, #00bcd4, #00ff96);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.upskill-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.7); /* BusinessModel jaisa subtitle color */
+  margin-bottom: 50px;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 40px auto 0;
+  position: relative;
+  z-index: 1;
+}
+
+/* --- Card ka design BusinessModel ke pricing-card jaisa --- */
+.course-card {
+  /* BusinessModel se liya gaya glass-morphism effect */
+  background: rgba(15, 20, 35, 0.6);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.1); /* Default border */
+  border-radius: 16px; /* BusinessModel jaisi rounded corners */
+  padding: 30px;
+  text-align: left;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); /* BusinessModel jaisa smooth transition */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.course-card:hover {
+  /* BusinessModel se liya gaya hover effect */
+  transform: translateY(-10px);
+  box-shadow: 0 20px 60px rgba(0, 188, 212, 0.4);
+  border-color: #00ffc8; /* Bright cyan border on hover */
+}
+
+.course-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.course-card p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85); /* BusinessModel jaisa description color */
+  margin-bottom: 25px;
+  flex-grow: 1;
+}
+
+/* --- Button ka design bhi BusinessModel theme ke according --- */
+.course-button {
+  display: inline-block;
+  padding: 12px 25px;
+  /* BusinessModel se liya gaya gradient */
+  background: linear-gradient(135deg, #00bcd4, #00ff96);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.course-button:hover {
+  /* Gradient ko thoda dark kiya hover ke liye */
+  background: linear-gradient(135deg, #0097a7, #00e676);
+  transform: scale(1.05);
+}

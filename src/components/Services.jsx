@@ -27,10 +27,22 @@ const Services = () => {
             Comprehensive cybersecurity solutions to protect your digital assets
           </p>
         </div>
-        
-        <div className={`services-grid ${isVisible ? 'slide-up' : ''}`}>
+                <div className={`services-grid ${isVisible ? 'slide-up' : ''}`}>
           {featuresData.map(feature => {
-            // Check if it's an external link (like UpSkill)
+            // NAYI CHECK: Pehle humare nayi route (UpSkill) ke liye check karenge
+            if (feature.route) {
+              return (
+                <Link 
+                  key={feature.id} 
+                  to={feature.route}
+                  className="service-link"
+                >
+                  <FeatureCard feature={feature} />
+                </Link>
+              )
+            }
+            
+            // PURANA LOGIC: Agar koi external link hoti toh yeh use hota
             if (feature.isExternal && feature.externalLink) {
               return (
                 <a
@@ -45,7 +57,7 @@ const Services = () => {
               )
             }
             
-            // Internal route for other features (using numeric ID)
+            // PURANA LOGIC: Baaki saare features ke liye yeh route use hota
             return (
               <Link 
                 key={feature.id} 
