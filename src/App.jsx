@@ -8,6 +8,10 @@ import BusinessModel from './components/Features/BusinessModel.jsx'
 import Dashboard from './components/Dashboard/Dashboard.jsx'
 import FeaturePage from './components/Features/FeaturePage.jsx'
 import LoginScreen from './components/Features/LoginScreen.jsx'
+
+// NAYI IMPORT
+import UpSkillPage from './components/UpSkillPage.jsx'
+
 import './App.css'
 import './components/Navbar.css'
 import './components/Footer.css'
@@ -19,6 +23,9 @@ import './components/Common/Loader.css'
 import './components/Dashboard/Dashboard.css'
 import './components/Dashboard/Terminal.css'
 import './components/Features/UniversalCmdLineFeature.css'
+
+// NAYI CSS IMPORT
+import './components/UpSkillPage.css'
 
 function App() {
   return (
@@ -32,6 +39,10 @@ function App() {
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/feature/:featureId" element={<FeaturePage />} />
           <Route path="/login" element={<LoginScreen />} />
+          
+          {/* NAYI ROUTE */}
+          <Route path="/upskill" element={<UpSkillPage />} />
+
         </Routes>
       </main>
       <Footer />

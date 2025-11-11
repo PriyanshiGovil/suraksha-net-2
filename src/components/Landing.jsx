@@ -142,7 +142,7 @@ const Landing = () => {
               Welcome to <span className="gradient-text">C0mrades</span>
             </h1>
             <p className="hero-slogan gradient-text">
-              Har Click Pe Suraksha, Har Insaan Ki Raksha.
+              Comrades -  Real Defenders Of Your Site!
             </p>
             <p className="hero-description">
               C0mrades is your comprehensive cybersecurity solution...

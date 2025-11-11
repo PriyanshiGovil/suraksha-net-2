@@ -31,13 +31,12 @@
     fullDescription: 'Comprehensive enterprise platform for data intelligence and secure communications.',
     actions: ['Start Chat', 'Analyze Data', 'Generate Report']
   },
-  {
+    {
     id: 5,
     title: 'UpSkill with C0mrades',
     icon: 'bi-mortarboard',
     description: 'Take lessons about cybersecurity from the mentor.',
-    externalLink: 'https://youtu.be/v3iB6oQq_f0?si=KehhISxgRI4AHE9f',
-    isExternal: true
+    route: '/upskill' // Yeh line add ki hai, hum external link hata rahe hain
   }
 ];
 

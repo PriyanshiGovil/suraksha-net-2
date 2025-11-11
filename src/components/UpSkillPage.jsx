@@ -1,6 +1,9 @@
 import React from 'react';
 import './UpSkillPage.css';
 
+import bgVideo from '../assets/bgvideo.mp4';
+
+
 const UpSkillPage = () => {
   const courses = [
     {
@@ -23,11 +26,19 @@ const UpSkillPage = () => {
     }
   ];
 
-  return (
+ return (
     <div className="upskill-page">
+      {/* --- Yahan pe video background add kiya hai --- */}
+      <div className="upskill-video-background">
+      <video loop muted playsInline controls style={{ width: '100%', height: 'auto', position: 'relative', zIndex: 10 }}>
+    <source src={bgVideo} type="video/mp4" />
+    Your browser does not support the video tag.
+</video>
+      </div>
+
       <div className="container">
-        <h1 className="upskill-title">UpSkill with C0mrades</h1>
-        <p className="upskill-subtitle">level up with team comrades.</p>
+        <h1 className="upskill-title">UpSkill with COmrades</h1>
+        <p className="upskill-subtitle">level up with the team cOmrades</p>
         
         <div className="courses-grid">
           {courses.map(course => (
@@ -44,5 +55,6 @@ const UpSkillPage = () => {
     </div>
   );
 };
+
 
 export default UpSkillPage;

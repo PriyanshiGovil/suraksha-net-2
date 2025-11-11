@@ -1,14 +1,46 @@
-/* --- Yeh code BusinessModel page ke colors se inspired hai --- */
+/* --- Yeh code BusinessModel page ke colors + Services page ka video background --- */
 
 .upskill-page {
+  position: relative; /* Video background ke liye zaroori */
+  overflow: hidden;   /* Video background ke liye zaroori */
   min-height: 100vh;
-  /* BusinessModel se liya gaya background gradient */
   background: linear-gradient(135deg, #0a0e1f 0%, #1a1f35 50%, #0a0e1f 100%);
   padding: 80px 20px;
-  position: relative;
-  overflow: hidden;
   color: #ffffff;
   text-align: center;
+}
+
+/* --- Video Background Styles (from Services) --- */
+.upskill-video-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.upskill-video-background video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Optional dark overlay for readability */
+.upskill-video-background::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* 50% black overlay */
+  z-index: 0;
+}
+
+.upskill-page .container {
+  position: relative; /* Content ko video ke uppar lane ke liye */
+  z-index: 1;
 }
 
 /* BusinessModel se liya gaya subtle overlay effect */

@@ -36,7 +36,7 @@ const Footer = () => {
               <img src={logo} alt="SurakshaNet Logo" className="logo" />
               <span className="logo-text">C0mrades</span>
             </div>
-            <p className="slogan">Har Click Pe Suraksha, Har Insaan Ki Raksha.</p>
+            <p className="slogan">"Comrades - Real Defenders Of Your Site!".</p>
             <div className="social-links">
               {socialLinks.map((social, index) => (
                 <a 
