@@ -1,0 +1,124 @@
+/* --- Main Page Layout (Fixes the full page issue) --- */
+.about-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Pura page cover karega */
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0a0e1f 0%, #1a1f35 50%, #0a0e1f 100%);
+  color: #ffffff;
+  text-align: center;
+}
+
+.about-page .container {
+  max-width: 900px;
+  width: 100%;
+}
+
+/* --- Header Styling --- */
+.about-header {
+  margin-bottom: 60px;
+}
+
+.about-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, #00bcd4, #00ff96);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.about-subtitle {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* --- Content Sections --- */
+.about-content {
+  text-align: left;
+}
+
+.about-section {
+  margin-bottom: 40px;
+  padding: 40px;
+  background: rgba(15, 20, 35, 0.7);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.about-section:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 188, 212, 0.2);
+  border-color: rgba(0, 255, 150, 0.3);
+}
+
+/* --- Icon and Heading --- */
+.section-icon {
+  font-size: 3rem;
+  color: #00bcd4;
+  margin-bottom: 20px;
+}
+
+.section-heading {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.section-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* --- New Features List for better look --- */
+.features-list {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+  background: rgba(0, 188, 212, 0.1);
+}
+
+.feature-item .feature-icon {
+  font-size: 2rem;
+  color: #00ff96;
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+.feature-item h4 {
+  font-size: 1.2rem;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.feature-item p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+}
